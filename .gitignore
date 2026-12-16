@@ -96,3 +96,4 @@ AGENTS.md
 ps_deploy.prev.exe
 build_exe.ps1
 ps_deploy.ico
+codesign.pfx
